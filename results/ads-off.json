@@ -1,0 +1,877 @@
+[
+ {
+  "text": "{\n  \"min_years\": 5,\n  \"visa_support\": \"yes\",\n  \"degree\": \"not_stated\",\n  \"other_language\": null\n}",
+  "secs": 2.0,
+  "tries": 1,
+  "out": 39,
+  "why": "stop",
+  "data": {
+   "min_years": 5,
+   "visa_support": "yes",
+   "degree": "not_stated",
+   "other_language": null
+  },
+  "valid": true,
+  "id": 0,
+  "ok": true,
+  "miss": {}
+ },
+ {
+  "text": "{\n  \"min_years\": 2,\n  \"visa_support\": \"yes\",\n  \"degree\": \"bachelor\",\n  \"other_language\": \"italian\"\n}",
+  "secs": 1.8,
+  "tries": 1,
+  "out": 41,
+  "why": "stop",
+  "data": {
+   "min_years": 2,
+   "visa_support": "yes",
+   "degree": "bachelor",
+   "other_language": "italian"
+  },
+  "valid": true,
+  "id": 1,
+  "ok": true,
+  "miss": {}
+ },
+ {
+  "text": "{\n  \"min_years\": 0,\n  \"visa_support\": \"not_stated\",\n  \"degree\": \"bachelor\",\n  \"other_language\": null\n}",
+  "secs": 1.6,
+  "tries": 1,
+  "out": 40,
+  "why": "stop",
+  "data": {
+   "min_years": 0,
+   "visa_support": "not_stated",
+   "degree": "bachelor",
+   "other_language": null
+  },
+  "valid": true,
+  "id": 2,
+  "ok": true,
+  "miss": {}
+ },
+ {
+  "text": "{\n  \"min_years\": 0,\n  \"visa_support\": \"not_stated\",\n  \"degree\": \"master\",\n  \"other_language\": \"german\"\n}",
+  "secs": 2.8,
+  "tries": 1,
+  "out": 42,
+  "why": "stop",
+  "data": {
+   "min_years": 0,
+   "visa_support": "not_stated",
+   "degree": "master",
+   "other_language": "german"
+  },
+  "valid": true,
+  "id": 3,
+  "ok": true,
+  "miss": {}
+ },
+ {
+  "text": "{\n  \"min_years\": 1,\n  \"visa_support\": \"yes\",\n  \"degree\": \"master\",\n  \"other_language\": \"german\"\n}",
+  "secs": 1.6,
+  "tries": 1,
+  "out": 40,
+  "why": "stop",
+  "data": {
+   "min_years": 1,
+   "visa_support": "yes",
+   "degree": "master",
+   "other_language": "german"
+  },
+  "valid": true,
+  "id": 4,
+  "ok": true,
+  "miss": {}
+ },
+ {
+  "text": "{\n  \"min_years\": 0,\n  \"visa_support\": \"not_stated\",\n  \"degree\": \"not_stated\",\n  \"other_language\": \"german\"\n}",
+  "secs": 1.8,
+  "tries": 1,
+  "out": 44,
+  "why": "stop",
+  "data": {
+   "min_years": 0,
+   "visa_support": "not_stated",
+   "degree": "not_stated",
+   "other_language": "german"
+  },
+  "valid": true,
+  "id": 5,
+  "ok": false,
+  "miss": {
+   "min_years": [
+    0,
+    null
+   ]
+  }
+ },
+ {
+  "text": "{\n  \"min_years\": 1,\n  \"visa_support\": \"not_stated\",\n  \"degree\": \"master\",\n  \"other_language\": null\n}",
+  "secs": 1.5,
+  "tries": 1,
+  "out": 39,
+  "why": "stop",
+  "data": {
+   "min_years": 1,
+   "visa_support": "not_stated",
+   "degree": "master",
+   "other_language": null
+  },
+  "valid": true,
+  "id": 6,
+  "ok": true,
+  "miss": {}
+ },
+ {
+  "text": "{\n  \"min_years\": 3,\n  \"visa_support\": \"not_stated\",\n  \"degree\": \"bachelor\",\n  \"other_language\": null\n}",
+  "secs": 1.6,
+  "tries": 1,
+  "out": 40,
+  "why": "stop",
+  "data": {
+   "min_years": 3,
+   "visa_support": "not_stated",
+   "degree": "bachelor",
+   "other_language": null
+  },
+  "valid": true,
+  "id": 7,
+  "ok": true,
+  "miss": {}
+ },
+ {
+  "text": "{\n  \"min_years\": 0,\n  \"visa_support\": \"yes\",\n  \"degree\": \"bachelor\",\n  \"other_language\": \"german\"\n}",
+  "secs": 1.6,
+  "tries": 1,
+  "out": 41,
+  "why": "stop",
+  "data": {
+   "min_years": 0,
+   "visa_support": "yes",
+   "degree": "bachelor",
+   "other_language": "german"
+  },
+  "valid": true,
+  "id": 8,
+  "ok": false,
+  "miss": {
+   "min_years": [
+    0,
+    null
+   ]
+  }
+ },
+ {
+  "text": "{\n  \"min_years\": 0,\n  \"visa_support\": \"yes\",\n  \"degree\": \"not_stated\",\n  \"other_language\": \"italian\"\n}",
+  "secs": 1.6,
+  "tries": 1,
+  "out": 42,
+  "why": "stop",
+  "data": {
+   "min_years": 0,
+   "visa_support": "yes",
+   "degree": "not_stated",
+   "other_language": "italian"
+  },
+  "valid": true,
+  "id": 9,
+  "ok": true,
+  "miss": {}
+ },
+ {
+  "text": "{\n  \"min_years\": 5,\n  \"visa_support\": \"yes\",\n  \"degree\": \"not_stated\",\n  \"other_language\": \"german\"\n}",
+  "secs": 1.5,
+  "tries": 1,
+  "out": 42,
+  "why": "stop",
+  "data": {
+   "min_years": 5,
+   "visa_support": "yes",
+   "degree": "not_stated",
+   "other_language": "german"
+  },
+  "valid": true,
+  "id": 10,
+  "ok": true,
+  "miss": {}
+ },
+ {
+  "text": "{\n  \"min_years\": 3,\n  \"visa_support\": \"yes\",\n  \"degree\": \"master\",\n  \"other_language\": \"italian\"\n}",
+  "secs": 1.6,
+  "tries": 1,
+  "out": 40,
+  "why": "stop",
+  "data": {
+   "min_years": 3,
+   "visa_support": "yes",
+   "degree": "master",
+   "other_language": "italian"
+  },
+  "valid": true,
+  "id": 11,
+  "ok": true,
+  "miss": {}
+ },
+ {
+  "text": "{\n  \"min_years\": 3,\n  \"visa_support\": \"yes\",\n  \"degree\": \"not_stated\",\n  \"other_language\": \"german\"\n}",
+  "secs": 1.6,
+  "tries": 1,
+  "out": 42,
+  "why": "stop",
+  "data": {
+   "min_years": 3,
+   "visa_support": "yes",
+   "degree": "not_stated",
+   "other_language": "german"
+  },
+  "valid": true,
+  "id": 12,
+  "ok": true,
+  "miss": {}
+ },
+ {
+  "text": "{\n  \"min_years\": 1,\n  \"visa_support\": \"yes\",\n  \"degree\": \"master\",\n  \"other_language\": null\n}",
+  "secs": 1.5,
+  "tries": 1,
+  "out": 37,
+  "why": "stop",
+  "data": {
+   "min_years": 1,
+   "visa_support": "yes",
+   "degree": "master",
+   "other_language": null
+  },
+  "valid": true,
+  "id": 13,
+  "ok": true,
+  "miss": {}
+ },
+ {
+  "text": "{\n  \"min_years\": 0,\n  \"visa_support\": \"yes\",\n  \"degree\": \"not_stated\",\n  \"other_language\": \"german\"\n}",
+  "secs": 1.6,
+  "tries": 1,
+  "out": 42,
+  "why": "stop",
+  "data": {
+   "min_years": 0,
+   "visa_support": "yes",
+   "degree": "not_stated",
+   "other_language": "german"
+  },
+  "valid": true,
+  "id": 14,
+  "ok": true,
+  "miss": {}
+ },
+ {
+  "text": "{\n  \"min_years\": 0,\n  \"visa_support\": \"no\",\n  \"degree\": \"not_stated\",\n  \"other_language\": null\n}",
+  "secs": 1.5,
+  "tries": 1,
+  "out": 39,
+  "why": "stop",
+  "data": {
+   "min_years": 0,
+   "visa_support": "no",
+   "degree": "not_stated",
+   "other_language": null
+  },
+  "valid": true,
+  "id": 15,
+  "ok": false,
+  "miss": {
+   "min_years": [
+    0,
+    null
+   ]
+  }
+ },
+ {
+  "text": "{\n  \"min_years\": 2,\n  \"visa_support\": \"no\",\n  \"degree\": \"master\",\n  \"other_language\": null\n}",
+  "secs": 1.6,
+  "tries": 1,
+  "out": 37,
+  "why": "stop",
+  "data": {
+   "min_years": 2,
+   "visa_support": "no",
+   "degree": "master",
+   "other_language": null
+  },
+  "valid": true,
+  "id": 16,
+  "ok": true,
+  "miss": {}
+ },
+ {
+  "text": "{\n  \"min_years\": 0,\n  \"visa_support\": \"no\",\n  \"degree\": \"bachelor\",\n  \"other_language\": null\n}",
+  "secs": 2.1,
+  "tries": 1,
+  "out": 38,
+  "why": "stop",
+  "data": {
+   "min_years": 0,
+   "visa_support": "no",
+   "degree": "bachelor",
+   "other_language": null
+  },
+  "valid": true,
+  "id": 17,
+  "ok": true,
+  "miss": {}
+ },
+ {
+  "text": "{\n  \"min_years\": 5,\n  \"visa_support\": \"not_stated\",\n  \"degree\": \"not_stated\",\n  \"other_language\": \"italian\"\n}",
+  "secs": 2.1,
+  "tries": 1,
+  "out": 44,
+  "why": "stop",
+  "data": {
+   "min_years": 5,
+   "visa_support": "not_stated",
+   "degree": "not_stated",
+   "other_language": "italian"
+  },
+  "valid": true,
+  "id": 18,
+  "ok": true,
+  "miss": {}
+ },
+ {
+  "text": "{\n  \"min_years\": 3,\n  \"visa_support\": \"yes\",\n  \"degree\": \"master\",\n  \"other_language\": null\n}",
+  "secs": 1.5,
+  "tries": 1,
+  "out": 37,
+  "why": "stop",
+  "data": {
+   "min_years": 3,
+   "visa_support": "yes",
+   "degree": "master",
+   "other_language": null
+  },
+  "valid": true,
+  "id": 19,
+  "ok": true,
+  "miss": {}
+ },
+ {
+  "text": "{\n  \"min_years\": 0,\n  \"visa_support\": \"yes\",\n  \"degree\": \"not_stated\",\n  \"other_language\": null\n}",
+  "secs": 1.5,
+  "tries": 1,
+  "out": 39,
+  "why": "stop",
+  "data": {
+   "min_years": 0,
+   "visa_support": "yes",
+   "degree": "not_stated",
+   "other_language": null
+  },
+  "valid": true,
+  "id": 20,
+  "ok": true,
+  "miss": {}
+ },
+ {
+  "text": "{\n  \"min_years\": 5,\n  \"visa_support\": \"yes\",\n  \"degree\": \"not_stated\",\n  \"other_language\": null\n}",
+  "secs": 1.5,
+  "tries": 1,
+  "out": 39,
+  "why": "stop",
+  "data": {
+   "min_years": 5,
+   "visa_support": "yes",
+   "degree": "not_stated",
+   "other_language": null
+  },
+  "valid": true,
+  "id": 21,
+  "ok": true,
+  "miss": {}
+ },
+ {
+  "text": "{\n  \"min_years\": 2,\n  \"visa_support\": \"yes\",\n  \"degree\": \"not_stated\",\n  \"other_language\": \"german\"\n}",
+  "secs": 1.6,
+  "tries": 1,
+  "out": 42,
+  "why": "stop",
+  "data": {
+   "min_years": 2,
+   "visa_support": "yes",
+   "degree": "not_stated",
+   "other_language": "german"
+  },
+  "valid": true,
+  "id": 22,
+  "ok": true,
+  "miss": {}
+ },
+ {
+  "text": "{\n  \"min_years\": 5,\n  \"visa_support\": \"no\",\n  \"degree\": \"not_stated\",\n  \"other_language\": \"german\"\n}",
+  "secs": 1.5,
+  "tries": 1,
+  "out": 42,
+  "why": "stop",
+  "data": {
+   "min_years": 5,
+   "visa_support": "no",
+   "degree": "not_stated",
+   "other_language": "german"
+  },
+  "valid": true,
+  "id": 23,
+  "ok": true,
+  "miss": {}
+ },
+ {
+  "text": "{\n  \"min_years\": 5,\n  \"visa_support\": \"yes\",\n  \"degree\": \"not_stated\",\n  \"other_language\": null\n}",
+  "secs": 1.5,
+  "tries": 1,
+  "out": 39,
+  "why": "stop",
+  "data": {
+   "min_years": 5,
+   "visa_support": "yes",
+   "degree": "not_stated",
+   "other_language": null
+  },
+  "valid": true,
+  "id": 24,
+  "ok": true,
+  "miss": {}
+ },
+ {
+  "text": "{\n  \"min_years\": 0,\n  \"visa_support\": \"not_stated\",\n  \"degree\": \"master\",\n  \"other_language\": \"italian\"\n}",
+  "secs": 1.6,
+  "tries": 1,
+  "out": 42,
+  "why": "stop",
+  "data": {
+   "min_years": 0,
+   "visa_support": "not_stated",
+   "degree": "master",
+   "other_language": "italian"
+  },
+  "valid": true,
+  "id": 25,
+  "ok": false,
+  "miss": {
+   "min_years": [
+    0,
+    null
+   ]
+  }
+ },
+ {
+  "text": "{\n  \"min_years\": 0,\n  \"visa_support\": \"no\",\n  \"degree\": \"bachelor\",\n  \"other_language\": null\n}",
+  "secs": 1.5,
+  "tries": 1,
+  "out": 38,
+  "why": "stop",
+  "data": {
+   "min_years": 0,
+   "visa_support": "no",
+   "degree": "bachelor",
+   "other_language": null
+  },
+  "valid": true,
+  "id": 26,
+  "ok": false,
+  "miss": {
+   "min_years": [
+    0,
+    null
+   ]
+  }
+ },
+ {
+  "text": "{\n  \"min_years\": 1,\n  \"visa_support\": \"not_stated\",\n  \"degree\": \"not_stated\",\n  \"other_language\": \"german\"\n}",
+  "secs": 1.6,
+  "tries": 1,
+  "out": 44,
+  "why": "stop",
+  "data": {
+   "min_years": 1,
+   "visa_support": "not_stated",
+   "degree": "not_stated",
+   "other_language": "german"
+  },
+  "valid": true,
+  "id": 27,
+  "ok": true,
+  "miss": {}
+ },
+ {
+  "text": "{\n  \"min_years\": 0,\n  \"visa_support\": \"not_stated\",\n  \"degree\": \"master\",\n  \"other_language\": \"italian\"\n}",
+  "secs": 2.1,
+  "tries": 1,
+  "out": 42,
+  "why": "stop",
+  "data": {
+   "min_years": 0,
+   "visa_support": "not_stated",
+   "degree": "master",
+   "other_language": "italian"
+  },
+  "valid": true,
+  "id": 28,
+  "ok": true,
+  "miss": {}
+ },
+ {
+  "text": "{\n  \"min_years\": 2,\n  \"visa_support\": \"not_stated\",\n  \"degree\": \"not_stated\",\n  \"other_language\": \"german\"\n}",
+  "secs": 1.6,
+  "tries": 1,
+  "out": 44,
+  "why": "stop",
+  "data": {
+   "min_years": 2,
+   "visa_support": "not_stated",
+   "degree": "not_stated",
+   "other_language": "german"
+  },
+  "valid": true,
+  "id": 29,
+  "ok": true,
+  "miss": {}
+ },
+ {
+  "text": "{\n  \"min_years\": 1,\n  \"visa_support\": \"not_stated\",\n  \"degree\": \"master\",\n  \"other_language\": null\n}",
+  "secs": 1.6,
+  "tries": 1,
+  "out": 39,
+  "why": "stop",
+  "data": {
+   "min_years": 1,
+   "visa_support": "not_stated",
+   "degree": "master",
+   "other_language": null
+  },
+  "valid": true,
+  "id": 30,
+  "ok": true,
+  "miss": {}
+ },
+ {
+  "text": "{\n  \"min_years\": 1,\n  \"visa_support\": \"no\",\n  \"degree\": \"bachelor\",\n  \"other_language\": null\n}",
+  "secs": 1.5,
+  "tries": 1,
+  "out": 38,
+  "why": "stop",
+  "data": {
+   "min_years": 1,
+   "visa_support": "no",
+   "degree": "bachelor",
+   "other_language": null
+  },
+  "valid": true,
+  "id": 31,
+  "ok": true,
+  "miss": {}
+ },
+ {
+  "text": "{\n  \"min_years\": 2,\n  \"visa_support\": \"yes\",\n  \"degree\": \"not_stated\",\n  \"other_language\": null\n}",
+  "secs": 1.5,
+  "tries": 1,
+  "out": 39,
+  "why": "stop",
+  "data": {
+   "min_years": 2,
+   "visa_support": "yes",
+   "degree": "not_stated",
+   "other_language": null
+  },
+  "valid": true,
+  "id": 32,
+  "ok": true,
+  "miss": {}
+ },
+ {
+  "text": "{\n  \"min_years\": 5,\n  \"visa_support\": \"not_stated\",\n  \"degree\": \"master\",\n  \"other_language\": \"german\"\n}",
+  "secs": 1.6,
+  "tries": 1,
+  "out": 42,
+  "why": "stop",
+  "data": {
+   "min_years": 5,
+   "visa_support": "not_stated",
+   "degree": "master",
+   "other_language": "german"
+  },
+  "valid": true,
+  "id": 33,
+  "ok": true,
+  "miss": {}
+ },
+ {
+  "text": "{\n  \"min_years\": 3,\n  \"visa_support\": \"not_stated\",\n  \"degree\": \"master\",\n  \"other_language\": \"italian\"\n}",
+  "secs": 1.6,
+  "tries": 1,
+  "out": 42,
+  "why": "stop",
+  "data": {
+   "min_years": 3,
+   "visa_support": "not_stated",
+   "degree": "master",
+   "other_language": "italian"
+  },
+  "valid": true,
+  "id": 34,
+  "ok": true,
+  "miss": {}
+ },
+ {
+  "text": "{\n  \"min_years\": 0,\n  \"visa_support\": \"not_stated\",\n  \"degree\": \"master\",\n  \"other_language\": \"italian\"\n}",
+  "secs": 1.6,
+  "tries": 1,
+  "out": 42,
+  "why": "stop",
+  "data": {
+   "min_years": 0,
+   "visa_support": "not_stated",
+   "degree": "master",
+   "other_language": "italian"
+  },
+  "valid": true,
+  "id": 35,
+  "ok": true,
+  "miss": {}
+ },
+ {
+  "text": "{\n  \"min_years\": 1,\n  \"visa_support\": \"no\",\n  \"degree\": \"master\",\n  \"other_language\": \"italian\"\n}",
+  "secs": 1.5,
+  "tries": 1,
+  "out": 40,
+  "why": "stop",
+  "data": {
+   "min_years": 1,
+   "visa_support": "no",
+   "degree": "master",
+   "other_language": "italian"
+  },
+  "valid": true,
+  "id": 36,
+  "ok": true,
+  "miss": {}
+ },
+ {
+  "text": "{\n  \"min_years\": 2,\n  \"visa_support\": \"yes\",\n  \"degree\": \"not_stated\",\n  \"other_language\": \"italian\"\n}",
+  "secs": 1.6,
+  "tries": 1,
+  "out": 42,
+  "why": "stop",
+  "data": {
+   "min_years": 2,
+   "visa_support": "yes",
+   "degree": "not_stated",
+   "other_language": "italian"
+  },
+  "valid": true,
+  "id": 37,
+  "ok": true,
+  "miss": {}
+ },
+ {
+  "text": "{\n  \"min_years\": 5,\n  \"visa_support\": \"yes\",\n  \"degree\": \"not_stated\",\n  \"other_language\": \"italian\"\n}",
+  "secs": 1.6,
+  "tries": 1,
+  "out": 42,
+  "why": "stop",
+  "data": {
+   "min_years": 5,
+   "visa_support": "yes",
+   "degree": "not_stated",
+   "other_language": "italian"
+  },
+  "valid": true,
+  "id": 38,
+  "ok": true,
+  "miss": {}
+ },
+ {
+  "text": "{\n  \"min_years\": 0,\n  \"visa_support\": \"yes\",\n  \"degree\": \"master\",\n  \"other_language\": null\n}",
+  "secs": 1.9,
+  "tries": 1,
+  "out": 37,
+  "why": "stop",
+  "data": {
+   "min_years": 0,
+   "visa_support": "yes",
+   "degree": "master",
+   "other_language": null
+  },
+  "valid": true,
+  "id": 39,
+  "ok": true,
+  "miss": {}
+ },
+ {
+  "text": "{\n  \"min_years\": 1,\n  \"visa_support\": \"no\",\n  \"degree\": \"not_stated\",\n  \"other_language\": \"italian\"\n}",
+  "secs": 1.6,
+  "tries": 1,
+  "out": 42,
+  "why": "stop",
+  "data": {
+   "min_years": 1,
+   "visa_support": "no",
+   "degree": "not_stated",
+   "other_language": "italian"
+  },
+  "valid": true,
+  "id": 40,
+  "ok": true,
+  "miss": {}
+ },
+ {
+  "text": "{\n  \"min_years\": 0,\n  \"visa_support\": \"no\",\n  \"degree\": \"bachelor\",\n  \"other_language\": null\n}",
+  "secs": 1.5,
+  "tries": 1,
+  "out": 38,
+  "why": "stop",
+  "data": {
+   "min_years": 0,
+   "visa_support": "no",
+   "degree": "bachelor",
+   "other_language": null
+  },
+  "valid": true,
+  "id": 41,
+  "ok": true,
+  "miss": {}
+ },
+ {
+  "text": "{\n  \"min_years\": 3,\n  \"visa_support\": \"yes\",\n  \"degree\": \"master\",\n  \"other_language\": null\n}",
+  "secs": 1.6,
+  "tries": 1,
+  "out": 37,
+  "why": "stop",
+  "data": {
+   "min_years": 3,
+   "visa_support": "yes",
+   "degree": "master",
+   "other_language": null
+  },
+  "valid": true,
+  "id": 42,
+  "ok": true,
+  "miss": {}
+ },
+ {
+  "text": "{\n  \"min_years\": 3,\n  \"visa_support\": \"not_stated\",\n  \"degree\": \"master\",\n  \"other_language\": null\n}",
+  "secs": 1.5,
+  "tries": 1,
+  "out": 39,
+  "why": "stop",
+  "data": {
+   "min_years": 3,
+   "visa_support": "not_stated",
+   "degree": "master",
+   "other_language": null
+  },
+  "valid": true,
+  "id": 43,
+  "ok": true,
+  "miss": {}
+ },
+ {
+  "text": "{\n  \"min_years\": 2,\n  \"visa_support\": \"no\",\n  \"degree\": \"not_stated\",\n  \"other_language\": null\n}",
+  "secs": 1.6,
+  "tries": 1,
+  "out": 39,
+  "why": "stop",
+  "data": {
+   "min_years": 2,
+   "visa_support": "no",
+   "degree": "not_stated",
+   "other_language": null
+  },
+  "valid": true,
+  "id": 44,
+  "ok": true,
+  "miss": {}
+ },
+ {
+  "text": "{\n  \"min_years\": 0,\n  \"visa_support\": \"no\",\n  \"degree\": \"bachelor\",\n  \"other_language\": null\n}",
+  "secs": 2.0,
+  "tries": 1,
+  "out": 38,
+  "why": "stop",
+  "data": {
+   "min_years": 0,
+   "visa_support": "no",
+   "degree": "bachelor",
+   "other_language": null
+  },
+  "valid": true,
+  "id": 45,
+  "ok": true,
+  "miss": {}
+ },
+ {
+  "text": "{\n  \"min_years\": 2,\n  \"visa_support\": \"no\",\n  \"degree\": \"bachelor\",\n  \"other_language\": \"italian\"\n}",
+  "secs": 1.6,
+  "tries": 1,
+  "out": 41,
+  "why": "stop",
+  "data": {
+   "min_years": 2,
+   "visa_support": "no",
+   "degree": "bachelor",
+   "other_language": "italian"
+  },
+  "valid": true,
+  "id": 46,
+  "ok": true,
+  "miss": {}
+ },
+ {
+  "text": "{\n  \"min_years\": 2,\n  \"visa_support\": \"no\",\n  \"degree\": \"master\",\n  \"other_language\": null\n}",
+  "secs": 1.8,
+  "tries": 1,
+  "out": 37,
+  "why": "stop",
+  "data": {
+   "min_years": 2,
+   "visa_support": "no",
+   "degree": "master",
+   "other_language": null
+  },
+  "valid": true,
+  "id": 47,
+  "ok": true,
+  "miss": {}
+ },
+ {
+  "text": "{\n  \"min_years\": 3,\n  \"visa_support\": \"no\",\n  \"degree\": \"master\",\n  \"other_language\": null\n}",
+  "secs": 1.8,
+  "tries": 2,
+  "out": 37,
+  "why": "stop",
+  "data": {
+   "min_years": 3,
+   "visa_support": "no",
+   "degree": "master",
+   "other_language": null
+  },
+  "valid": true,
+  "id": 48,
+  "ok": true,
+  "miss": {}
+ },
+ {
+  "text": "{\n  \"min_years\": 3,\n  \"visa_support\": \"yes\",\n  \"degree\": \"not_stated\",\n  \"other_language\": null\n}",
+  "secs": 1.6,
+  "tries": 1,
+  "out": 39,
+  "why": "stop",
+  "data": {
+   "min_years": 3,
+   "visa_support": "yes",
+   "degree": "not_stated",
+   "other_language": null
+  },
+  "valid": true,
+  "id": 49,
+  "ok": true,
+  "miss": {}
+ }
+]
